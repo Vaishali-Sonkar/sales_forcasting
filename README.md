@@ -1,3 +1,6 @@
+#live Link
+https://salesforcasting-fromvaishali.streamlit.app
+
 # SalesIQ — Sales Intelligence & Forecasting
 
 SalesIQ helps retail planners compare historical revenue, inspect seasonal patterns, and prepare a short-term revenue plan. It runs locally with the supplied Superstore snapshot. No API keys, training jobs or Colab session are needed.
