@@ -1,0 +1,24 @@
+{
+    "selected_model": "XGBoost Ablation",
+    "validation_rmse": 2217.936190118385,
+    "test_metrics": {
+        "MAE": 2043.2108812890624,
+        "RMSE": 2989.1678909127704,
+        "WAPE (%)": 66.36779949311222,
+        "Bias": -676.5839221761069,
+        "Bias (%)": -21.97687301807914
+    },
+    "test_baseline_improvement": 6.703725009822388,
+    "feature_count": 33,
+    "training_observations": 1458,
+    "last_training_date": "2014-12-31",
+    "validated_horizon": 30,
+    "versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "xgboost": "3.4.1",
+        "statsmodels": "0.15.0",
+        "joblib": "1.6.0"
+    }
+}

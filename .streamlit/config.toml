@@ -1,0 +1,15 @@
+[theme]
+base="dark"
+primaryColor="#4298FF"
+backgroundColor="#091323"
+secondaryBackgroundColor="#122139"
+textColor="#E6EFFB"
+borderColor="#263A54"
+[client]
+showErrorDetails="none"
+toolbarMode="minimal"
+[server]
+address="127.0.0.1"
+headless=true
+[browser]
+gatherUsageStats=false
